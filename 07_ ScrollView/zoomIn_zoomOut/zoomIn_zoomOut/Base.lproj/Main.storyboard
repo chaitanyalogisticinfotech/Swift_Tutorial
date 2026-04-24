@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="AlP-hM-xAP">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="zoomIn_zoomOut" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Utw-8W-O8Z">
+                                <rect key="frame" x="0.0" y="172" width="393" height="680"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="10" minimumInteritemSpacing="10" id="bEU-M2-AmV">
+                                    <size key="itemSize" width="128" height="128"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" restorationIdentifier="imagesCollectionCell" reuseIdentifier="imagesCollectionCell" id="KRJ-8t-MVo" customClass="imagesCollectionCell" customModule="zoomIn_zoomOut" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="127.99999999999997" height="128"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="Vx1-Dj-ShP">
+                                            <rect key="frame" x="0.0" y="0.0" width="127.99999999999997" height="128"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Xfo-2U-rZ7">
+                                                    <rect key="frame" x="0.0" y="0.0" width="128" height="128"/>
+                                                </imageView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="trailing" secondItem="Xfo-2U-rZ7" secondAttribute="trailing" id="6g0-e8-b4m"/>
+                                                <constraint firstItem="Xfo-2U-rZ7" firstAttribute="top" secondItem="Vx1-Dj-ShP" secondAttribute="top" id="T9B-iv-A0f"/>
+                                                <constraint firstAttribute="bottom" secondItem="Xfo-2U-rZ7" secondAttribute="bottom" id="Zt8-x8-xJb"/>
+                                                <constraint firstItem="Xfo-2U-rZ7" firstAttribute="leading" secondItem="Vx1-Dj-ShP" secondAttribute="leading" id="p7p-bD-aXO"/>
+                                            </constraints>
+                                        </collectionViewCellContentView>
+                                        <connections>
+                                            <outlet property="imgGallaryPhotos" destination="Xfo-2U-rZ7" id="3FD-Tj-1kl"/>
+                                        </connections>
+                                    </collectionViewCell>
+                                </cells>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Utw-8W-O8Z" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="EcG-QW-Ql4"/>
+                            <constraint firstItem="Utw-8W-O8Z" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="KGI-0u-oZS"/>
+                            <constraint firstAttribute="bottom" secondItem="Utw-8W-O8Z" secondAttribute="bottom" id="ZE1-gY-N2W"/>
+                            <constraint firstItem="Utw-8W-O8Z" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="ow8-BK-Rqq"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="oPi-6n-9Ay"/>
+                    <connections>
+                        <outlet property="ImagesCollection" destination="Utw-8W-O8Z" id="Ghq-5V-1CB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1066.4122137404579" y="133.80281690140845"/>
+        </scene>
+        <!--Scale Image View-->
+        <scene sceneID="xkI-fB-hJx">
+            <objects>
+                <viewController restorationIdentifier="scaleImageView" storyboardIdentifier="scaleImageView" id="rD3-Bg-1kk" customClass="scaleImageView" customModule="zoomIn_zoomOut" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="l2L-9q-bfe">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" maximumZoomScale="10" translatesAutoresizingMaskIntoConstraints="NO" id="nJT-Je-9ef">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="kEg-9e-dXG">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                    </imageView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="leading" secondItem="dhR-lt-p7v" secondAttribute="leading" id="0Ag-Sy-Wr1"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="trailing" secondItem="dhR-lt-p7v" secondAttribute="trailing" id="8Oa-a2-w3m"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="centerY" secondItem="yff-iH-8uG" secondAttribute="centerY" id="YKy-8z-s0G"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="top" secondItem="dhR-lt-p7v" secondAttribute="top" id="axv-HV-jwA"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="height" relation="lessThanOrEqual" secondItem="yff-iH-8uG" secondAttribute="height" id="jEN-YQ-deB"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="width" relation="lessThanOrEqual" secondItem="yff-iH-8uG" secondAttribute="width" id="ojf-pe-er9"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="bottom" secondItem="dhR-lt-p7v" secondAttribute="bottom" id="we1-gM-PxJ"/>
+                                    <constraint firstItem="kEg-9e-dXG" firstAttribute="centerX" secondItem="yff-iH-8uG" secondAttribute="centerX" id="zvO-Oq-UOk"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="dhR-lt-p7v"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="yff-iH-8uG"/>
+                                <connections>
+                                    <outlet property="delegate" destination="rD3-Bg-1kk" id="ee0-vz-RKL"/>
+                                </connections>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="8mE-yI-N5P"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="nJT-Je-9ef" secondAttribute="bottom" id="6gq-mZ-VoP"/>
+                            <constraint firstItem="nJT-Je-9ef" firstAttribute="top" secondItem="l2L-9q-bfe" secondAttribute="top" id="FCJ-01-HRP"/>
+                            <constraint firstItem="nJT-Je-9ef" firstAttribute="leading" secondItem="8mE-yI-N5P" secondAttribute="leading" id="dTa-NL-fBf"/>
+                            <constraint firstItem="nJT-Je-9ef" firstAttribute="trailing" secondItem="8mE-yI-N5P" secondAttribute="trailing" id="j57-Bk-KCk"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imgZoomInZoomOut" destination="kEg-9e-dXG" id="v62-bT-g0F"/>
+                        <outlet property="scrView" destination="nJT-Je-9ef" id="X5I-Py-yEM"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dQ4-Mc-mCT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1867.9389312977098" y="133.80281690140845"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="jH3-Dl-ldQ">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="AlP-hM-xAP" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="bAi-1m-3pc">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="wol-a1-qyA"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dCh-ex-2av" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="133.80281690140845"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

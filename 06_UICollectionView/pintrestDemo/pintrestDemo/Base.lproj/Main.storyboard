@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="pintrestDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Qb5-NW-vBe">
+                                <rect key="frame" x="0.0" y="118" width="393" height="734"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewLayout key="collectionViewLayout" id="f2a-F4-slq" customClass="PinterestLayout" customModule="pintrestDemo" customModuleProvider="target"/>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" restorationIdentifier="PinterestLayoutCell" reuseIdentifier="PinterestLayoutCell" id="t6K-G0-eqi" customClass="PinterestLayoutCell" customModule="pintrestDemo" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="144" height="136"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO">
+                                            <rect key="frame" x="0.0" y="0.0" width="144" height="136"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="MDl-PG-ZjI">
+                                                    <rect key="frame" x="0.0" y="0.0" width="144" height="136"/>
+                                                </imageView>
+                                            </subviews>
+                                        </view>
+                                        <constraints>
+                                            <constraint firstItem="MDl-PG-ZjI" firstAttribute="leading" secondItem="t6K-G0-eqi" secondAttribute="leading" id="ZlH-3b-DbY"/>
+                                            <constraint firstAttribute="bottom" secondItem="MDl-PG-ZjI" secondAttribute="bottom" id="gwR-gP-Rq7"/>
+                                            <constraint firstAttribute="trailing" secondItem="MDl-PG-ZjI" secondAttribute="trailing" id="wZL-yg-t6d"/>
+                                            <constraint firstItem="MDl-PG-ZjI" firstAttribute="top" secondItem="t6K-G0-eqi" secondAttribute="top" id="xze-2K-m6p"/>
+                                        </constraints>
+                                        <size key="customSize" width="144" height="136"/>
+                                        <connections>
+                                            <outlet property="imgViewer" destination="MDl-PG-ZjI" id="G0V-Yc-C1k"/>
+                                        </connections>
+                                    </collectionViewCell>
+                                </cells>
+                                <connections>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="ti7-ti-i9x"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="Kqg-ce-CkJ"/>
+                                </connections>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Qb5-NW-vBe" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="CuR-VG-Kw1"/>
+                            <constraint firstAttribute="bottom" secondItem="Qb5-NW-vBe" secondAttribute="bottom" id="EXa-8a-FOm"/>
+                            <constraint firstItem="Qb5-NW-vBe" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="l6Q-jy-gHi"/>
+                            <constraint firstItem="Qb5-NW-vBe" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="wat-Jf-Dti"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="myCollection" destination="Qb5-NW-vBe" id="GQI-Go-IbP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
